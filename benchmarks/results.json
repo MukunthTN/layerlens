@@ -1,0 +1,180 @@
+{
+  "environment": {
+    "python_version": "3.14.2",
+    "torch_version": "2.10.0+cpu",
+    "device": "cpu",
+    "threads": 1,
+    "steps": 40,
+    "warmup": 5
+  },
+  "results": {
+    "MLP": [
+      {
+        "mode": "baseline",
+        "steps": 40,
+        "total_ms": 32.824299996718764,
+        "ms_per_step": 0.8206074999179691,
+        "peak_py_kb": 4.19140625,
+        "overhead_pct": 0.0,
+        "slowdown_x": 1.0
+      },
+      {
+        "mode": "manual_hooks",
+        "steps": 40,
+        "total_ms": 53.3720999956131,
+        "ms_per_step": 1.3343024998903275,
+        "peak_py_kb": 34.0576171875,
+        "overhead_pct": 62.599354749220446,
+        "slowdown_x": 1.6259935474922045
+      },
+      {
+        "mode": "torch_profiler",
+        "steps": 40,
+        "total_ms": 264.43410012871027,
+        "ms_per_step": 6.610852503217757,
+        "peak_py_kb": 240.466796875,
+        "overhead_pct": 705.6046896815593,
+        "slowdown_x": 8.056046896815593
+      },
+      {
+        "mode": "layerlens_forward_only",
+        "steps": 40,
+        "total_ms": 221.0647000465542,
+        "ms_per_step": 5.526617501163855,
+        "peak_py_kb": 633.7568359375,
+        "overhead_pct": 573.4787948826103,
+        "slowdown_x": 6.734787948826103
+      },
+      {
+        "mode": "layerlens_sampled_5",
+        "steps": 40,
+        "total_ms": 121.86529999598861,
+        "ms_per_step": 3.046632499899715,
+        "peak_py_kb": 432.7763671875,
+        "overhead_pct": 271.26549540483944,
+        "slowdown_x": 3.712654954048394
+      },
+      {
+        "mode": "layerlens_full",
+        "steps": 40,
+        "total_ms": 280.2897000219673,
+        "ms_per_step": 7.007242500549182,
+        "peak_py_kb": 989.21875,
+        "overhead_pct": 753.9091467296669,
+        "slowdown_x": 8.53909146729667
+      }
+    ],
+    "CNN": [
+      {
+        "mode": "baseline",
+        "steps": 40,
+        "total_ms": 297.6389001123607,
+        "ms_per_step": 7.440972502809018,
+        "peak_py_kb": 2.92578125,
+        "overhead_pct": 0.0,
+        "slowdown_x": 1.0
+      },
+      {
+        "mode": "manual_hooks",
+        "steps": 40,
+        "total_ms": 297.541500069201,
+        "ms_per_step": 7.438537501730025,
+        "peak_py_kb": 33.0986328125,
+        "overhead_pct": -0.03272423165216445,
+        "slowdown_x": 0.9996727576834784
+      },
+      {
+        "mode": "torch_profiler",
+        "steps": 40,
+        "total_ms": 422.9009000118822,
+        "ms_per_step": 10.572522500297055,
+        "peak_py_kb": 8.4462890625,
+        "overhead_pct": 42.08522469752247,
+        "slowdown_x": 1.4208522469752247
+      },
+      {
+        "mode": "layerlens_forward_only",
+        "steps": 40,
+        "total_ms": 770.8213999867439,
+        "ms_per_step": 19.270534999668598,
+        "peak_py_kb": 703.5341796875,
+        "overhead_pct": 158.9787153815424,
+        "slowdown_x": 2.589787153815424
+      },
+      {
+        "mode": "layerlens_sampled_5",
+        "steps": 40,
+        "total_ms": 465.7644999679178,
+        "ms_per_step": 11.644112499197945,
+        "peak_py_kb": 467.0830078125,
+        "overhead_pct": 56.48643365907095,
+        "slowdown_x": 1.5648643365907096
+      },
+      {
+        "mode": "layerlens_full",
+        "steps": 40,
+        "total_ms": 1375.0966000370681,
+        "ms_per_step": 34.3774150009267,
+        "peak_py_kb": 1133.5205078125,
+        "overhead_pct": 362.00164008063456,
+        "slowdown_x": 4.620016400806345
+      }
+    ],
+    "GRU": [
+      {
+        "mode": "baseline",
+        "steps": 40,
+        "total_ms": 616.0013999324292,
+        "ms_per_step": 15.40003499831073,
+        "peak_py_kb": 5.53125,
+        "overhead_pct": 0.0,
+        "slowdown_x": 1.0
+      },
+      {
+        "mode": "manual_hooks",
+        "steps": 40,
+        "total_ms": 495.76600012369454,
+        "ms_per_step": 12.394150003092363,
+        "peak_py_kb": 10.1611328125,
+        "overhead_pct": -19.518689376667584,
+        "slowdown_x": 0.8048131062333241
+      },
+      {
+        "mode": "torch_profiler",
+        "steps": 40,
+        "total_ms": 4384.6964000258595,
+        "ms_per_step": 109.61741000064649,
+        "peak_py_kb": 9.0205078125,
+        "overhead_pct": 611.7997459919455,
+        "slowdown_x": 7.117997459919455
+      },
+      {
+        "mode": "layerlens_forward_only",
+        "steps": 40,
+        "total_ms": 977.3534999694675,
+        "ms_per_step": 24.433837499236688,
+        "peak_py_kb": 720.81640625,
+        "overhead_pct": 58.66092188697558,
+        "slowdown_x": 1.5866092188697558
+      },
+      {
+        "mode": "layerlens_sampled_5",
+        "steps": 40,
+        "total_ms": 575.6343000102788,
+        "ms_per_step": 14.39085750025697,
+        "peak_py_kb": 444.4541015625,
+        "overhead_pct": -6.553085744054858,
+        "slowdown_x": 0.9344691425594515
+      },
+      {
+        "mode": "layerlens_full",
+        "steps": 40,
+        "total_ms": 736.8463999591768,
+        "ms_per_step": 18.42115999897942,
+        "peak_py_kb": 1078.046875,
+        "overhead_pct": 19.61765022612017,
+        "slowdown_x": 1.1961765022612016
+      }
+    ]
+  }
+}
